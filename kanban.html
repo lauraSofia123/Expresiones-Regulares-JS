@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablero Kanban ✨</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="container">
+        <nav class="nav-back">
+            <a href="index.html">← Volver al inicio</a>
+        </nav>
+
+        <header>
+            <h1>Organizador de Tareas</h1>
+            <p>Ejercicio 3: Drag & Drop</p>
+        </header>
+
+        <section class="card">
+            <div class="card-icon">📝</div>
+            <div class="card-header">
+                <h2>Tablero Kanban</h2>
+            </div>
+            <div class="card-body">
+                <p class="cute-text">Arrastra tus tareas entre las columnas </p>
+                <div class="board">
+                    <div class="list list-pink" id="porHacer">
+                        <div class="list-header">
+                            <span>Por Hacer</span>
+                        </div>
+                        <div class="item" draggable="true">
+                            <div class="item-dot"></div>
+                            <span>Tarea1</span>
+                        </div>
+                        <div class="item" draggable="true">
+                            <div class="item-dot"></div>
+                            <span>Tarea2</span>
+                        </div>
+                        <div class="item" draggable="true">
+                            <div class="item-dot"></div>
+                            <span>Tarea3</span>
+                        </div>
+                    </div>
+
+                    <div class="list list-purple" id="enProceso">
+                        <div class="list-header">
+                            <span>Trabajando</span>
+                        </div>
+                        <div class="item" draggable="true">
+                            <div class="item-dot"></div>
+                            <span>Tarea4</span>
+                        </div>
+                    </div>
+
+                    <div class="list list-lavender" id="terminado">
+                        <div class="list-header">
+                            <span>Listo</span>
+                        </div>
+                        <div class="item" draggable="true">
+                            <div class="item-dot"></div>
+                            <span>Tarea5</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p></p>
+        </footer>
+    </div>
+
+    <script src="kanban.js"></script>
+</body>
+</html>

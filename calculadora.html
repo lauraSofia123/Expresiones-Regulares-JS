@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Días ✨</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <div class="container">
+        <nav class="nav-back">
+            <a href="index.html">← Volver al inicio</a>
+        </nav>
+
+        <header>
+            <h1>Calculadora de Días</h1>
+            <p>Ejercicio 2: Manejo de Fechas</p>
+        </header>
+
+        <section class="card">
+            <div class="card-icon">🗓️</div>
+            <div class="card-header">
+                <h2>Calcular dias</h2>
+            </div>
+            <div class="card-body">
+                <div class="fechas-container">
+                    <div class="fecha-box">
+                        <label> Desde</label>
+                        <input type="date" id="fechaInicial">
+                    </div>
+                    <div class="fecha-box">
+                        <label> Hasta</label>
+                        <input type="date" id="fechaFinal">
+                    </div>
+                </div>
+                <div class="resultado-box">
+                    <div class="resultado-numero" id="contador">-</div>
+                    <p>días para la fecha </p>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Hecho por laura</p>
+        </footer>
+    </div>
+
+    <script src="calculadora.js"></script>
+</body>
+</html>
